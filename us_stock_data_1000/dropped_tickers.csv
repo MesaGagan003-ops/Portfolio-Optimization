@@ -1,0 +1,248 @@
+Ticker,Name,First price date,Missing days,Reason
+ACI,Albertsons,2020-06-26,1380,started after the first trading day
+AHR,American Healthcare REIT,2024-02-07,2289,started after the first trading day
+ALGM,Allegro MicroSystems,2020-10-29,1467,started after the first trading day
+AM,Antero Midstream,2017-05-04,588,started after the first trading day
+APG,APi Group,2020-04-29,1339,started after the first trading day
+APPF,AppFolio,2015-06-26,121,started after the first trading day
+AVTR,Avantor,2019-05-17,1100,started after the first trading day
+BHF,Brighthouse Financial,2017-07-17,638,started after the first trading day
+BILL,Bill Holdings,2019-12-12,1245,started after the first trading day
+BJ,BJ's Wholesale Club,2018-06-28,878,started after the first trading day
+BROS,Dutch Bros Inc.,2021-09-15,1687,started after the first trading day
+BSY,Bentley Systems,2020-09-23,1441,started after the first trading day
+BTSG,BrightSpring Health Services,2024-01-26,2281,started after the first trading day
+CART,Maplebear Inc.,2023-09-19,2192,started after the first trading day
+CAVA,Cava Group,2023-06-15,2127,started after the first trading day
+CHWY,Chewy,2019-06-14,1119,started after the first trading day
+CHYM,Chime Financial,2025-06-12,2626,started after the first trading day
+CNM,Core & Main,2021-07-22,1649,started after the first trading day
+CR,Crane,2023-03-29,2073,started after the first trading day
+CRBG,Corebridge Financial,2022-09-16,1940,started after the first trading day
+CTVA,Corteva,2019-05-24,1105,started after the first trading day
+DBX,Dropbox,2018-03-23,811,started after the first trading day
+DOCN,DigitalOcean,2021-03-24,1566,started after the first trading day
+DOCS,Doximity,2021-06-24,1630,started after the first trading day
+DOCU,Docusign,2018-04-27,835,started after the first trading day
+DT,Dynatrace,2019-08-01,1152,started after the first trading day
+DTM,DT Midstream,2021-07-01,1635,started after the first trading day
+DUOL,Duolingo,2021-07-28,1653,started after the first trading day
+ELAN,Elanco,2018-09-20,936,started after the first trading day
+ELF,e.l.f. Beauty,2016-09-22,434,started after the first trading day
+EQH,Equitable Holdings,2018-05-10,844,started after the first trading day
+ESAB,ESAB,2022-03-29,1822,started after the first trading day
+FND,Floor & Decor,2017-04-27,583,started after the first trading day
+FOUR,Shift4,2020-06-05,1365,started after the first trading day
+GKOS,Glaukos,2015-06-25,120,started after the first trading day
+GXO,GXO Logistics,2021-07-22,1649,started after the first trading day
+HGV,Hilton Grand Vacations,2017-01-04,505,started after the first trading day
+HIMS,Hims & Hers Health,2019-09-13,1182,started after the first trading day
+HLI,Houlihan Lokey,2015-08-13,154,started after the first trading day
+HLNE,Hamilton Lane,2017-03-01,543,started after the first trading day
+KD,Kyndryl,2021-10-22,1714,started after the first trading day
+KNF,Knife River Corporation,2023-06-06,2120,started after the first trading day
+KNSL,Kinsale Capital Group,2016-07-28,395,started after the first trading day
+KRYS,Krystal Biotech,2017-09-20,684,started after the first trading day
+LIVN,LivaNova,2015-10-19,200,started after the first trading day
+LNTH,Lantheus Holdings,2015-06-25,120,started after the first trading day
+MEDP,Medpace,2016-08-11,405,started after the first trading day
+MP,MP Materials,2020-06-22,1376,started after the first trading day
+NTNX,Nutanix,2016-09-30,440,started after the first trading day
+NVST,Envista Holdings,2019-09-18,1185,started after the first trading day
+NVT,nVent Electric plc,2018-04-24,832,started after the first trading day
+NXT,Nextpower,2023-02-09,2040,started after the first trading day
+OLLI,Ollie's Bargain Outlet,2015-07-16,134,started after the first trading day
+ONTO,Onto Innovation,2019-10-28,1213,started after the first trading day
+PATH,UiPath,2021-04-21,1585,started after the first trading day
+PEN,"Penumbra, Inc.",2015-09-18,179,started after the first trading day
+PFGC,Performance Food Group,2015-09-30,187,started after the first trading day
+PINS,Pinterest,2019-04-18,1080,started after the first trading day
+PK,Park Hotels & Resorts,2017-01-04,505,started after the first trading day
+PLNT,Planet Fitness,2015-08-06,149,started after the first trading day
+PR,Permian Resources,2016-04-15,323,started after the first trading day
+PSN,Parsons Corporation,2019-05-08,1093,started after the first trading day
+ROIV,Roivant Sciences,2020-12-08,1494,started after the first trading day
+RYAN,Ryan Specialty,2021-07-22,1649,started after the first trading day
+SARO,StandardAero,2024-10-02,2453,started after the first trading day
+SHC,Sotera Health,2020-11-20,1483,started after the first trading day
+SITM,SiTime,2019-11-20,1230,started after the first trading day
+SOLS,Solstice Advanced Materials,2025-10-20,2715,started after the first trading day
+TLN,Talen Energy,2023-06-02,2118,started after the first trading day
+TOST,"Toast, Inc.",2021-09-22,1692,started after the first trading day
+TRU,TransUnion,2015-06-25,120,started after the first trading day
+ULS,UL Solutions,2024-04-12,2334,started after the first trading day
+USFD,US Foods,2016-05-26,352,started after the first trading day
+VNT,Vontier,2020-09-24,1442,started after the first trading day
+VVV,Valvoline,2016-09-23,435,started after the first trading day
+WFRD,Weatherford International,2021-01-04,1511,started after the first trading day
+WH,Wyndham Hotels & Resorts,2018-05-21,851,started after the first trading day
+WING,Wingstop,2015-06-12,111,started after the first trading day
+WMG,Warner Music Group,2020-06-03,1363,started after the first trading day
+YETI,Yeti Holdings,2018-10-25,961,started after the first trading day
+ACMR,"ACM Research, Inc.",2017-11-02,715,started after the first trading day
+ACT,"Enact Holdings, Inc.",2021-09-16,1688,started after the first trading day
+ADIG,ADI Global Distribution,,2766,no data returned
+ADNT,Adient,2016-10-17,451,started after the first trading day
+ADT,ADT Inc.,2018-01-19,767,started after the first trading day
+AESI,"Atlas Energy Solutions, Inc.",2023-03-09,2059,started after the first trading day
+AGNT,"eXp World Holdings, Inc.",2018-02-07,780,started after the first trading day
+AHCO,AdaptHealth Corp.,2018-05-31,858,started after the first trading day
+ALHC,"Alignment Healthcare, Inc.",2021-03-26,1568,started after the first trading day
+ALRM,"Alarm.Com, Inc.",2015-06-26,121,started after the first trading day
+AMR,"Alpha Metallurgical Resources, Inc.",2021-02-08,1535,started after the first trading day
+AMRX,Amneal Pharmaceuticals,2018-05-07,841,started after the first trading day
+AMTM,Amentum,2024-09-24,2447,started after the first trading day
+APLE,"Apple Hospitality REIT, Inc.",2015-05-18,93,started after the first trading day
+ARLO,Arlo Technologies,2018-08-03,903,started after the first trading day
+ASO,Academy Sports + Outdoors,2020-10-02,1448,started after the first trading day
+ATMU,Atmus Filtration Technologies Inc.,2023-05-26,2114,started after the first trading day
+BL,"BlackLine Systems, Inc.",2016-10-28,460,started after the first trading day
+BNL,"Broadstone Net Lease, Inc.",2020-09-17,1437,started after the first trading day
+BOX,"Box, Inc.",2015-01-23,14,started after the first trading day
+BTU,"Peabody Energy, Inc.",2017-04-03,566,started after the first trading day
+CARG,CarGurus,2017-10-12,700,started after the first trading day
+CC,Chemours,2015-06-19,116,started after the first trading day
+CERT,"Certara, Inc.",2020-12-11,1497,started after the first trading day
+CLSK,"CleanSpark, Inc.",2016-11-16,473,started after the first trading day
+CNR,"Core Natural Resources, Inc.",2017-11-14,723,started after the first trading day
+CNXC,Concentrix,2020-11-24,1485,started after the first trading day
+COCO,The Vita Coco Company,2021-10-21,1713,started after the first trading day
+COLL,"Collegium Pharmaceutical, Inc.",2015-05-07,86,started after the first trading day
+CON,"Concentra Group Holdings Parent, Inc.",2024-07-25,2405,started after the first trading day
+CRC,California Resources Corporation,2020-10-28,1466,started after the first trading day
+CRGY,Crescent Energy Company,2021-12-08,1746,started after the first trading day
+CRSR,Corsair Gaming,2020-09-23,1441,started after the first trading day
+CSW,"CSW Industrials, Inc.",2015-09-30,187,started after the first trading day
+CURB,Curbline Properties Corp.,2024-09-26,2449,started after the first trading day
+CWEN,"Clearway Energy, Inc.",2015-05-15,92,started after the first trading day
+CWK,Cushman & Wakefield plc,2018-08-02,902,started after the first trading day
+CXM,"Sprinklr, Inc.",2021-06-23,1629,started after the first trading day
+DAVE,"Dave, Inc.",2021-04-26,1588,started after the first trading day
+DBD,Diebold Nixdorf,2023-08-14,2167,started after the first trading day
+DEA,"Easterly Government Properties, Inc.",2015-02-06,24,started after the first trading day
+DFH,"Dream Finders Homes, Inc.",2021-01-21,1523,started after the first trading day
+DFIN,"Donnelley Financial Solutions, Inc.",2016-09-26,436,started after the first trading day
+DV,DoubleVerify Holdings Inc.,,2766,no data returned
+EBC,"Eastern Bankshares, Inc.",2020-10-15,1457,started after the first trading day
+ECG,"Everus Construction Group, Inc.",2024-10-28,2471,started after the first trading day
+ENR,Energizer,2015-06-12,111,started after the first trading day
+EPRT,"Essential Properties Realty Trust, Inc.",2018-06-21,873,started after the first trading day
+ETSY,Etsy,2015-04-16,71,started after the first trading day
+EYE,National Vision Holdings,2017-10-27,711,started after the first trading day
+FA,First Advantage Corporation,2021-06-23,1629,started after the first trading day
+FBK,FB Financial Corp.,2016-09-16,430,started after the first trading day
+FBRT,"Franklin BSP Realty Trust, Inc.",2021-10-19,1711,started after the first trading day
+FCPT,"Four Corners Property Trust, Inc.",2015-11-10,216,started after the first trading day
+FG,"F&G Annuities & Life, Inc.",2022-11-22,1987,started after the first trading day
+FHB,"First Hawaiian, Inc.",2016-08-05,401,started after the first trading day
+FRSH,Freshworks,2021-09-22,1692,started after the first trading day
+FTDR,"Frontdoor, Inc.",2018-09-13,931,started after the first trading day
+FTRE,Fortrea,2023-06-16,2128,started after the first trading day
+GNL,"Global Net Lease, Inc.",2015-06-02,103,started after the first trading day
+GO,Grocery Outlet,2019-06-20,1123,started after the first trading day
+GOLF,Acushnet Company,2016-10-28,460,started after the first trading day
+GPOR,Gulfport Energy Corporation,2021-05-18,1604,started after the first trading day
+GSHD,"Goosehead Insurance, Inc.",2018-04-27,835,started after the first trading day
+GTES,Gates Corporation,2018-01-25,771,started after the first trading day
+GTM,ZoomInfo,2020-06-04,1364,started after the first trading day
+HAYW,"Hayward Holdings, Inc.",2021-03-12,1558,started after the first trading day
+HCC,"Warrior Met Coal, Inc.",2017-04-13,574,started after the first trading day
+HLX,"Helix Energy Solutions Group, Inc.",,2766,no data returned
+HRMY,"Harmony Biosciences Holdings, Inc.",2020-08-19,1417,started after the first trading day
+HZO,"MarineMax, Inc.",,2766,no data returned
+ICHR,"Ichor Holdings, Ltd.",2016-12-09,489,started after the first trading day
+IIPR,"Innovative Industrial Properties, Inc.",2016-12-01,483,started after the first trading day
+INDV,Indivior,,2766,no data returned
+INSP,"Inspire Medical Systems, Inc.",2018-05-03,839,started after the first trading day
+INSW,"International Seaways, Inc.",2016-11-16,473,started after the first trading day
+IRDM,Iridium Communications,,2766,no data returned
+ITGR,Integer Holdings Corporation,,2766,no data returned
+JBGS,JBG Smith,2017-07-06,631,started after the first trading day
+JXN,"Jackson Financial, Inc.",2021-09-01,1678,started after the first trading day
+KGS,"Kodiak Gas Services, Inc.",2023-06-29,2136,started after the first trading day
+KNTK,"Kinetik Holdings, Inc.",2018-11-13,974,started after the first trading day
+KRMN,Karman Holdings,2025-02-13,2544,started after the first trading day
+KTB,Kontoor Brands,2019-05-28,1106,started after the first trading day
+LAUR,"Laureate Education, Inc.",2017-02-01,524,started after the first trading day
+LBRT,"Liberty Energy, Inc.",2018-01-11,762,started after the first trading day
+LFST,Lifestance Health,2021-06-10,1620,started after the first trading day
+LIF,Life360,2024-06-06,2372,started after the first trading day
+LQDA,Liquidia Corporation,2018-07-26,897,started after the first trading day
+LTH,"Life Time Group Holdings, Inc.",2021-10-07,1703,started after the first trading day
+LW,Lamb Weston,2016-11-10,469,started after the first trading day
+LXP,Lexington Realty Trust,,2766,no data returned
+LYFT,"Lyft, Inc.",2019-03-29,1066,started after the first trading day
+LZ,"LegalZoom.com, Inc.",2021-06-30,1634,started after the first trading day
+MBC,"MasterBrand, Inc.",2022-12-09,1999,started after the first trading day
+MBGL,"Mobility Global, Inc.",,2766,no data returned
+MBIN,Merchants Bancorp,2017-10-27,711,started after the first trading day
+MFP,"Midera Food Processing, Inc.",,2766,no data returned
+MGY,"Magnolia Oil & Gas, Corp.",2017-06-29,627,started after the first trading day
+MIR,"Mirion Technologies, Inc.",2020-08-20,1418,started after the first trading day
+MRP,"Millrose Properties, Inc.",2025-02-05,2538,started after the first trading day
+MSGK,MSG Knickerbockers Corp.,2015-09-17,178,started after the first trading day
+NABL,"N-able, Inc.",2021-07-19,1646,started after the first trading day
+NATL,NCR Atleos,2023-10-11,2208,started after the first trading day
+NE,Noble Corporation,2021-06-09,1619,started after the first trading day
+NGVT,"Ingevity, Corp.",2016-05-03,335,started after the first trading day
+NTST,NETSTREIT Corp.,2020-08-13,1413,started after the first trading day
+NXRT,"NexPoint Residential Trust, Inc.",2015-03-19,52,started after the first trading day
+OGN,Organon & Co.,,2766,no data returned
+OSW,OneSpaWorld Holdings Limited,2017-11-17,726,started after the first trading day
+PAYO,Payoneer Global Inc.,2020-10-16,1458,started after the first trading day
+PCRX,"Pacira BioSciences, Inc.",,2766,no data returned
+PECO,Phillips Edison & Company,2021-02-25,1547,started after the first trading day
+PENG,"Penguin Solutions, Inc.",2017-05-24,602,started after the first trading day
+PGNY,"Progyny, Inc.",2019-10-25,1212,started after the first trading day
+PHIN,"PHINIA, Inc.",2023-06-28,2135,started after the first trading day
+PI,"Impinj, Inc.",2016-07-21,390,started after the first trading day
+PJT,"PJT Partners, Inc.",2015-09-22,181,started after the first trading day
+PLMR,"Palomar Holdings, Inc.",2019-04-17,1079,started after the first trading day
+PRVA,"Privia Health Group, Inc.",2021-04-28,1590,started after the first trading day
+PTGX,"Protagonist Therapeutics, Inc.",2016-08-11,405,started after the first trading day
+PTON,"Peloton Interactive, Inc.",2019-09-26,1191,started after the first trading day
+RAMP,"LiveRamp Holdings, Inc.",,2766,no data returned
+RAL,Ralliant Corp,2025-06-25,2634,started after the first trading day
+RCUS,"Arcus Biosciences, Inc.",2018-03-15,805,started after the first trading day
+RELY,Remitly,2021-09-23,1693,started after the first trading day
+REYN,Reynolds Consumer Products,2020-01-31,1278,started after the first trading day
+REZI,"Resideo Technologies, Inc.",2018-10-29,963,started after the first trading day
+ROAD,"Construction Partners, Inc.",2018-05-04,840,started after the first trading day
+RRR,"Red Rock Resorts, Inc.",2016-04-27,331,started after the first trading day
+RSI,"Rush Street Interactive, Inc.",2020-04-27,1337,started after the first trading day
+RUN,Sunrun,2015-08-05,148,started after the first trading day
+RXO,"RXO, Inc.",2022-10-27,1969,started after the first trading day
+SDGR,"Schrödinger, Inc.",2020-02-06,1282,started after the first trading day
+SEDG,SolarEdge,2015-03-26,57,started after the first trading day
+SEI,"Solaris Energy Infrastructure, Inc.",2017-05-12,594,started after the first trading day
+SEZL,Sezzle,2023-09-13,2188,started after the first trading day
+SHAK,"Shake Shack, Inc.",2015-01-30,19,started after the first trading day
+SLVM,Sylvamo Corp.,2021-09-23,1693,started after the first trading day
+SMPL,Simply Good Foods Company,2017-07-10,633,started after the first trading day
+SNDR,Schneider National,2017-04-06,569,started after the first trading day
+SONO,"Sonos, Inc.",2018-08-02,902,started after the first trading day
+SPHR,Sphere Entertainment,2020-04-09,1326,started after the first trading day
+STEP,StepStone Group,2020-09-16,1436,started after the first trading day
+TALO,"Talos Energy, Inc.",2018-05-10,844,started after the first trading day
+TENB,"Tenable, Inc.",2018-07-26,897,started after the first trading day
+TMDX,"TransMedics Group, Inc.",2019-05-02,1089,started after the first trading day
+UA,Under Armour (Class C),2016-03-23,307,started after the first trading day
+UE,Urban Edge Properties,2015-01-16,10,started after the first trading day
+UNIT,Uniti Group,2015-04-20,73,started after the first trading day
+UPWK,"Upwork, Inc.",2018-10-03,945,started after the first trading day
+VCTR,"Victory Capital Holdings, Inc.",2018-02-08,781,started after the first trading day
+VGNT,Versigent PLC,,2766,no data returned
+VIR,"Vir Biotechnology, Inc.",2019-10-11,1202,started after the first trading day
+VIRT,"Virtu Financial, Inc.",2015-04-16,71,started after the first trading day
+VRRM,Verra Mobility Corporation,2017-03-24,560,started after the first trading day
+VSNT,"Versant Media Group, Inc.",2025-12-15,2754,started after the first trading day
+VSTS,Vestis,2023-09-27,2198,started after the first trading day
+VSXY,Victoria's Secret,2021-07-21,1648,started after the first trading day
+WAY,Waystar Holding Corp,2024-06-07,2373,started after the first trading day
+WHD,"Cactus, Inc.",2018-02-08,781,started after the first trading day
+WRBY,Warby Parker,2021-09-29,1697,started after the first trading day
+WS,Worthington Steel,2023-11-28,2241,started after the first trading day
+WSC,WillScot Holdings Corp.,2015-11-05,213,started after the first trading day
+XHR,"Xenia Hotels & Resorts, Inc.",2015-02-04,22,started after the first trading day
+XPEL,"XPEL, Inc.",2019-07-01,1130,started after the first trading day
+YOU,"Clear Secure, Inc.",2021-06-30,1634,started after the first trading day
