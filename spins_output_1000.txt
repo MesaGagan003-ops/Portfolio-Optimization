@@ -1,0 +1,4 @@
+#Execution took 17.865 seconds.
+#runs 1000 | gamma_rel 1 (gamma0 39.8549) | seed 1797695790 | N 752 | format E then 0-based indices of +1 spins | best E -14635.2987719712
+#chosen-stock counts (count:runs): 15:1000
+-14635.2987719712 43 52 66 99 106 149 192 236 271 390 425 532 537 542 589
