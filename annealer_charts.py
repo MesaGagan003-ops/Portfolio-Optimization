@@ -54,7 +54,7 @@ def load_returns(n):
     return None
 
 
-def frontier(R, points=20):
+def frontier(R, points=20, max_return=None):
     """Long-only efficient frontier, weight cap 30 %. Returns (volatility %, return %)."""
     import cvxpy as cp
     T, n = R.shape
@@ -82,6 +82,8 @@ def frontier(R, points=20):
     r_min = mu @ w.value
     top = np.sort(mu)[::-1]
     r_max = CAP * top[:3].sum() + (1 - 3 * CAP) * top[3]
+    if max_return is not None:
+        r_max = min(r_max, max_return)
     prob = cp.Problem(cp.Minimize(var), base + [mu @ w >= target])
     vol, ret = [], []
     for t in np.linspace(r_min, r_max - 1e-6, points):
@@ -113,7 +115,8 @@ def chart_frontiers():
         R = load_returns(n)
         if R is not None:
             print(f"computing frontier for {n} stocks ...")
-            ax.plot(*frontier(R), color="red", lw=2, label="Efficient frontier")
+            limit = 0.80 if n == 752 else None   # stop at 80 % return so the portfolios stay visible
+            ax.plot(*frontier(R, max_return=limit), color="red", lw=2, label="Efficient frontier")
         else:
             ax.text(.5, .5, "price CSV not found:\nfrontier not drawn", transform=ax.transAxes,
                     ha="center", va="center", color="gray")
